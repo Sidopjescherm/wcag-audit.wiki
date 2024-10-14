@@ -1,5 +1,5 @@
 # WCAG TEST COOLBLUE
-In deze test moeten wij een website pakken die dicht bij ons staat. Ik heb gekozen voor de Coolbue website, omdat ik in een coolblue winkel werk. Ik ga de accessability testen van de Coolblue website en kijken of zij het hebben geoptimaliseerd hebben voor mensen met een beperking.
+In deze test moeten wij een website pakken die dicht bij ons staat. Ik heb gekozen voor de Coolbue website, omdat ik in een coolblue winkel werk. Ik ga de accessability testen van de Coolblue website en kijken of zij het geoptimaliseerd hebben voor mensen met een (tijdelijke) beperking.
 ![Lighthouse score Coolblue](https://github.com/user-attachments/assets/2c7a2c95-c633-40b6-983a-9a294bdad73d)
 
 
@@ -14,4 +14,5 @@ Bij de test zie ik al eeen aantal problemen die de website niet 'accessible' mak
 * **Sufficient space OR sizing.** De links op de coolblue website hebben niet een groot genoeg aantal ruimte tussen elkaar voor mensen die het moeilijker hebben om kleinere elementen aan te klikken. Dit is voor zowel de normale website EN de 'inverted colour' website.
 ![Spacing en sizing coolblue](https://github.com/user-attachments/assets/93d8de37-fac8-47cb-93fd-44f62a7fbdeb)
 
+* **Background and foreground colours contrast.** De lighthouse test geeft een melding over het contrast tussen de voorgrond en achtergrond kleuren. Hierna heb ik samen met Dion ook een test gedaan
 
