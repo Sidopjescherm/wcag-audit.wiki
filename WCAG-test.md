@@ -45,5 +45,5 @@ Nu zijn er zelf ook wat testen die ik kan doen volgens de checklist van de a11yp
 ## Conclusie:
 Coolblue is een bedrijf dat hun website heeft gemaakt voor de algemene non-beperkte bevolking, maar dat is toch niet wat we zoeken. 86 is een prima score, maar er is zeker ruimte voor verbetering zichtbaar EN voor een nu internationaal bedrijf als Coolblue vind IK dat het nodig is om dit aan te pakken. 
 
-Deze pagina krijgt de 'Vaatwasser Sid award.' Dit betekent dat dit product zorgvuldig in elkaar is gezet EN zorgvuldig is bedacht ALLEEN is het nog niet helemaal rond, want de nishoogte is hoger dan het deurpaneel. (oftewel, het werkt zeer goed, maar voor afwerking en het helemaal 100 maken kan het nog wat beter.)
+Deze website krijgt de 'Vaatwasser Sid award.' Dit betekent dat dit product zorgvuldig in elkaar is gezet EN zorgvuldig is bedacht ALLEEN is het nog niet helemaal rond, want de nishoogte is hoger dan het deurpaneel. (oftewel, het werkt zeer goed, maar voor afwerking en het helemaal 100 maken kan het nog wat beter.)
 ![1944082062-IMG-20230115-WA0003](https://github.com/user-attachments/assets/dafce9d4-ebc0-4fcc-9a9f-aa9ed4e2ff91)
