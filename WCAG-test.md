@@ -27,5 +27,20 @@ Bij de test zie ik al eeen aantal problemen die de website niet 'accessible' mak
 
 ## Eigen testen
 
-Nu zijn er zelf ook wat testen die ik kan doen volgens de checklist van de a11yproject, een project om het web toegankelijk te maken voor iedereen. Nu ga ik niet de gehele checklist af, maar het is wel belangrijk om een aantal punten te bekijken. 
+Nu zijn er zelf ook wat testen die ik kan doen volgens de checklist van de a11yproject, een project om het web toegankelijk te maken voor iedereen. Nu ga ik niet de gehele checklist af, maar het is wel belangrijk om een aantal punten te bekijken zoals:
 
+**Uses plain language.** Dit houdt in dat je typt in de woordenschat die algemene bevolking begrijpt en zo typt Coolblue ook. Er worden geen woorden gebruikt die in hoge academische cirkels alleen worden gebruikt. Ik heb als voorbeeld de productinformatie van de Sony XM4 koptelefoon gepakt.
+![image](https://github.com/user-attachments/assets/12501647-017c-461d-a8b9-c80903e02ec1)
+
+
+**Use a LANG element on HTML.** Ook dit doet Coolblue goed, want voor iemand die Text-to-speech aan heeft staan is dit cruciaal. Als jij de LANG element op Nederlands hebt staan zal de text-to-speech het herkennen als een Nederlandse site en leest het ook zo op.
+![image](https://github.com/user-attachments/assets/36042c22-82fa-492e-b121-3ab9926a6196)
+
+**Make sure that decorative images use null alt as an attribute.** Hier is Coolblue helaas wat minder goed in. We blijven bij hetzelfde voorbeeld en kijken naar alle afbeeldingen met de Sony XM4. Bij de alt staat allemaal 'Sony WH-1000XM4 Zwart' en dat kan enorm irritant zijn als je text-to-speech aan hebt. Dat je met 4 afbeeldingen als showmodel ook 4 keer moet horen 'Sony WH-1000XM4 Zwart' is een  minpuntje.
+![image](https://github.com/user-attachments/assets/76b002e6-3a8f-4357-bf39-c719eed76145)
+
+**Increase Text-size to 200%.** De laatste test die ikzelf uitvoer is het vergroten van de tekst op mijn PC. Op de weergave tab kies ik voor de 200% tekstgrootte om te kijken of er overloop is met de tekst OF dat sommige items juist van zich af duwen. Gelukkig is het niet het geval bij Coolblue.
+![image](https://github.com/user-attachments/assets/a0bfd2a6-1ec9-4895-9475-491cea07d24f)
+
+## Conclusie:
+Coolblue is een bedrijf dat hun website heeft gemaakt voor de algemene non-beperkte bevolking, maar dat is toch niet wat we zoeken. 86 is een prima score, maar er is zeker ruimte voor verbetering zichtbaar EN voor een nu internationaal bedrijf als Coolblue vind IK dat het nodig is om dit aan te pakken. 
