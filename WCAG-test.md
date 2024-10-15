@@ -14,5 +14,18 @@ Bij de test zie ik al eeen aantal problemen die de website niet 'accessible' mak
 * **Sufficient space OR sizing.** De links op de coolblue website hebben niet een groot genoeg aantal ruimte tussen elkaar voor mensen die het moeilijker hebben om kleinere elementen aan te klikken. Dit is voor zowel de normale website EN de 'inverted colour' website.
 ![Spacing en sizing coolblue](https://github.com/user-attachments/assets/93d8de37-fac8-47cb-93fd-44f62a7fbdeb)
 
-* **Background and foreground colours contrast.** De lighthouse test geeft een melding over het contrast tussen de voorgrond en achtergrond kleuren. Hierna heb ik samen met Dion ook een test gedaan
+* **Background and foreground colours contrast.** De lighthouse test geeft een melding over het contrast tussen de voorgrond en achtergrond kleuren. Hierna heb ik samen met Dion ook een test gedaan en alleen AA is goedgekeurd. Dit betekent dat mensen die kleurenblind zijn dit moeilijker kunnen onderscheiden.
+![image](https://github.com/user-attachments/assets/ffac3b93-70d2-43b9-9240-6f2759f5ae86)
+
+
+* **Links do not have a discernible name.** Wat coolblue hier heeft gedaan is 'a.link' gebruikt en het dus niet een uniek ID gegeven. Dit betekent dat mensen die text-to-speech aan hebben staan geen idee hebben wat hier nou staat. Dit zou belangrijke info kunnen zijn die hier nu niet benoemd wordt.
+![image](https://github.com/user-attachments/assets/9569d7ae-9747-4fd2-ae36-4136c7b98c11)
+
+
+* **Dit markeert het einde van de Lighthouse Automatische test.** Nu zijn er zelf ook testen die je nog handmatig kan doen, zo kijk ik nu voor interactieve elementen EN de keyboard functies. Deze testen zijn handig om te doen, want niet elk persoon kan een muis hanteren. Het lukt om met de TAB toets te navigeren op de website en elk element dat interactief MOET zijn is het ook. 
+![image](https://github.com/user-attachments/assets/7cace39e-e694-4d13-9cab-ec083996a398)
+
+## Eigen testen
+
+Nu zijn er zelf ook wat testen die ik kan doen volgens de checklist van de a11yproject, een project om het web toegankelijk te maken voor iedereen. Nu ga ik niet de gehele checklist af, maar het is wel belangrijk om een aantal punten te bekijken. 
 
